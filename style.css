@@ -1,0 +1,1479 @@
+﻿/* =========================================================================
+   BASE STYLES & LAYOUT
+   ========================================================================= */
+
+body {
+    background: #F7F9FB;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+    main h2 {
+        color: #004AAD;
+        font-size: 2.5rem;
+        margin-top: 20px;
+        margin-bottom: 5px;
+    }
+
+footer {
+    background-color: #004AAD; /* Primary Dark Blue */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 30px;
+}
+
+/* =========================================================================
+   HEADER & NAVIGATION
+   ========================================================================= */
+
+header {
+    background-color: #004AAD;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+    header h1 {
+        margin: 0;
+        font-size: 2em;
+    }
+
+nav {
+    margin-top: 10px;
+}
+
+    nav a {
+        color: #1abc9c;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 10px 20px;
+        border-radius: 8px;
+        transition: background-color 0.3s, color 0.3s;
+    }
+
+        nav a:hover {
+            background-color: #1abc9c;
+            color: #fff;
+            border-radius: 5px;
+        }
+
+/* =========================================================================
+   GENERAL FORM & BUTTON STYLES (Used by Login, Contact, etc.)
+   ========================================================================= */
+
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+    form h2 {
+        text-align: center;
+        color: #004AAD;
+        margin-bottom: 20px;
+    }
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+button {
+    background-color: #1abc9c;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 0;
+    width: 100%;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+    button:hover {
+        background-color: #16a085;
+    }
+
+/* =========================================================================
+   HOME PAGE (Banner & Features)
+   ========================================================================= */
+
+/* General Banner styles */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    overflow: hidden;
+}
+
+    .banner img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+    }
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+    .banner-text h2 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .banner-text p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    .banner-text .btn {
+        background-color: #1abc9c;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+    }
+
+        .banner-text .btn:hover {
+            background-color: #16a085;
+        }
+
+.home-features {
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* This is the grid container for the feature-cards defined below */
+.features-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+/* Styling for the small cards showing core services */
+.feature-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    text-align: left;
+    border-top: 4px solid #1abc9c; /* Accent color strip */
+    transition: transform 0.3s ease;
+}
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+    }
+
+    .feature-card h3 {
+        color: #004AAD;
+        margin-top: 0;
+    }
+
+.small-link {
+    display: inline-block;
+    color: #1abc9c;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+    .small-link:hover {
+        text-decoration: underline;
+    }
+
+/* =========================================================================
+   HOME PAGE - New Feature Enhancements (Spacing & Headings)
+   ========================================================================= */
+
+/* Ensure generous vertical space around major sections */
+.services-highlight,
+.why-choose-us-section,
+.appointment-cta-section,
+.prominent-services-section {
+    margin: 40px auto; /* Increased margin for breathing room */
+}
+
+    /* Section Heading Size Fix (Core Specialties & Why Choose Us) */
+    .services-highlight h3,
+    .why-choose-us-section h3 {
+        color: #004AAD;
+        font-size: 2.2rem;
+        margin-bottom: 25px;
+    }
+
+/* --- Prominent Services Section (The 3 main boxes) --- */
+.prominent-services-section {
+    background-color: #004AAD; /* Dark blue background */
+    padding: 60px 20px;
+    color: white;
+    text-align: center;
+}
+
+    .prominent-services-section .section-title {
+        font-size: 2.8rem;
+        color: white;
+        margin-bottom: 20px;
+    }
+
+    .prominent-services-section .section-description {
+        font-size: 1.1rem;
+        margin-bottom: 40px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        line-height: 1.6;
+    }
+
+.service-card-grid {
+    display: grid;
+    /* Forces 3 columns on desktop, adapts to fewer on smaller screens */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .service-card .icon {
+        font-size: 3rem;
+        color: #1abc9c;
+        margin-bottom: 15px;
+        text-align: left;
+    }
+
+    .service-card h4 {
+        font-size: 1.6rem;
+        color: white;
+        margin-bottom: 10px;
+    }
+
+    .service-card p {
+        font-size: 0.95rem;
+        color: #ddd;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        flex-grow: 1;
+    }
+
+    .service-card .btn {
+        background-color: #1abc9c;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+        display: block; /* Make the button fill the available width */
+        width: 100%; /* Ensure full width inside the card */
+    }
+
+        .service-card .btn:hover {
+            background-color: #16a085;
+        }
+
+
+/* Prominent Booking CTA Card */
+.appointment-cta-section {
+    padding: 40px 20px;
+    background: linear-gradient(90deg, #004AAD, #0056ba);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.cta-card {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+    .cta-card h2 {
+        color: white;
+        font-size: 2.2rem;
+        margin-bottom: 10px;
+    }
+
+    .cta-card p {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+
+.large-btn {
+    background-color: #1abc9c;
+    color: white;
+    padding: 15px 30px;
+    width: auto !important;
+    display: inline-block;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+    .large-btn:hover {
+        background-color: #16a085;
+    }
+
+
+/* Why Choose Us Layout (Split Image/Content) */
+
+/* The main container for the image and the content box */
+.split-content-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* Left Side: Image Holder */
+.split-content-image {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    height: 500px; /* Fixed height for visual consistency */
+}
+
+    .split-content-image img {
+        width: 100%;
+        height: 100%; /* Image now fills the wrapper height */
+        object-fit: cover;
+        display: block;
+    }
+
+/* Right Side: Content Box */
+.split-content-text-box {
+    flex: 2;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    height: 500px; /* Matches image height */
+    overflow-y: auto;
+}
+
+/* Styling for individual benefits boxes inside the right panel */
+.benefit-box-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.benefit-card {
+    background: #f7f9fb;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #1abc9c;
+    transition: box-shadow 0.3s ease;
+}
+
+    .benefit-card h4 {
+        color: #004AAD;
+        margin-top: 0;
+        font-size: 1.15rem;
+        display: flex;
+        align-items: center;
+    }
+
+/* =========================================================================
+   DOCTORS PAGE (Dynamic Grid Styles)
+   ========================================================================= */
+
+/* Style for the Doctor Grid container */
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.doctor-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+    .doctor-card img {
+        display: block;
+        width: 90%;
+        max-width: 280px;
+        height: 220px;
+        margin: 10px auto 10px auto;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+.doctor-details {
+    padding: 0 16px 16px 16px;
+    flex: 1;
+}
+
+    .doctor-details .btn {
+        width: 80%;
+        margin: 10px auto 0 auto;
+    }
+
+/* =========================================================================
+   APPOINTMENT PAGE (Banner & Form Card)
+   ========================================================================= */
+
+.appointment-banner-section {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+    .appointment-banner-section img.appointment-banner {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+    }
+
+.appointment-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50px;
+    transform: translateY(-50%);
+    text-align: left;
+    color: white;
+}
+
+    .appointment-banner-text h2 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .appointment-banner-text p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+    }
+
+    .appointment-banner-text .btn {
+        background-color: #1abc9c;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+    }
+
+        .appointment-banner-text .btn:hover {
+            background-color: #16a085;
+        }
+
+/* Specific styling for appointment and registration forms */
+.form-card {
+    max-width: 520px;
+    margin: 22px auto;
+    background: #ffffff;
+    padding: 26px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(2,16,24,0.06);
+    text-align: left;
+}
+
+    .form-card h2 {
+        text-align: center;
+        color: #004AAD;
+        margin-bottom: 12px;
+    }
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+    .form-row .col {
+        flex: 1;
+    }
+
+.form-card label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #2b3b40;
+}
+
+.form-card input, .form-card select, .form-card textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #d8e6eb;
+    font-size: 15px;
+}
+
+
+.form-card .btn {
+    display: block;
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #1abc9c;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+    .form-card .btn:hover {
+        background: #16a085;
+    }
+
+
+.form-card .small {
+    font-size: 13px;
+    color: #6f7a80;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* =========================================================================
+   SERVICES, ABOUT & CONTACT PAGES
+   ========================================================================= */
+
+.services-wrapper, .values-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.services-ul, .values-ul {
+    list-style: disc;
+    max-width: 760px;
+    text-align: justify;
+    padding-left: 30px;
+}
+
+    .services-ul li, .values-ul li {
+        margin: 10px 0;
+        line-height: 1.5;
+    }
+
+.about-details {
+    background: linear-gradient(180deg, rgba(0,120,170,0.04), rgba(94,212,179,0.02));
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(16,24,32,0.03);
+    margin-top: 18px;
+}
+
+    .about-details h3 {
+        color: #004AAD;
+        margin-top: 12px;
+    }
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin-top: 16px;
+    justify-items: center;
+}
+
+.team-card {
+    width: 180px;
+    text-align: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+}
+
+    .team-card img {
+        width: 100%;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+/* Contact Page Grid and Banner */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 20px;
+    align-items: start;
+}
+
+.panel {
+    background: #fff;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.contact-banner {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    filter: brightness(70%);
+}
+
+.contact-banner-text {
+    position: relative;
+    top: -220px;
+    margin-left: 28px;
+    color: white;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.6);
+}
+
+.contact-banner-section {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+    .contact-banner-section img.contact-banner {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+    }
+
+.contact-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+    .contact-banner-text h2 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .contact-banner-text p {
+        font-size: 1.2rem;
+    }
+
+/* =========================================================================
+   DASHBOARD & MISC
+   ========================================================================= */
+
+.dashboard {
+    padding: 20px;
+    background: white;
+    margin: 30px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+    .dashboard h2 {
+        color: #004AAD;
+        text-align: center;
+    }
+
+/* =========================================================================
+   DASHBOARD SPECIFIC STYLES
+   ========================================================================= */
+
+.dashboard-section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+
+    .dashboard-section h3 {
+        color: #1abc9c;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 8px;
+        margin-top: 0;
+        text-align: left;
+    }
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+    .dashboard-table th, .dashboard-table td {
+        padding: 12px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+
+    .dashboard-table th {
+        background-color: #004AAD;
+        color: white;
+        font-weight: 600;
+    }
+
+/* Status Badges */
+.status-badge {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status-pending {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.status-confirmed {
+    background-color: #28a745;
+    color: white;
+}
+
+.status-cancelled {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Reports List */
+.report-list {
+    list-style: none;
+    padding: 0;
+}
+
+    .report-list li {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px 0;
+        border-bottom: 1px dashed #eee;
+    }
+
+        .report-list li:last-child {
+            border-bottom: none;
+        }
+
+.download-link {
+    color: #004AAD;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    .download-link:hover {
+        text-decoration: underline;
+    }
+
+/* =========================================================================
+   MEDIA QUERIES (Responsiveness)
+   ========================================================================= */
+
+@media (max-width:900px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-banner-text {
+        top: -180px;
+    }
+}
+
+@media (max-width:800px) {
+    /* Stack split content vertically */
+    .split-content-container {
+        flex-direction: column;
+    }
+
+    .split-content-image, .split-content-text-box {
+        max-width: 100%;
+        height: auto; /* Allow height to adjust on mobile */
+    }
+
+        .split-content-image img {
+            height: 250px; /* Shorter image on mobile */
+        }
+}
+
+@media (max-width:700px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .appointment-banner-text {
+        left: 20px;
+        right: 20px;
+        transform: none;
+        top: 30%;
+        text-align: left;
+    }
+}
+
+@media (max-width:600px) {
+    .doctors-grid .doctor-card {
+        flex-direction: column;
+    }
+
+        .doctors-grid .doctor-card img {
+            width: 100%;
+            height: 200px;
+            max-width: 100%;
+        }
+
+    .prominent-services-section .section-title {
+        font-size: 2rem;
+    }
+
+    .prominent-services-section .section-description {
+        font-size: 0.9rem;
+    }
+
+    .service-card h4 {
+        font-size: 1.4rem;
+    }
+
+    .service-card p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner-text {
+        left: 50%; /* Center banner text on very small screens */
+        max-width: 90%;
+        padding: 0 10px;
+    }
+
+        .banner-text h2 {
+            font-size: 2rem;
+        }
+
+        .banner-text p {
+            font-size: 1rem;
+        }
+}
+
+/* Styling for the About Page Banner */
+.small-banner {
+    height: 40vh !important;
+}
+
+/* --- DOCTOR DASHBOARD STYLES --- */
+
+/* Main layout and container */
+.dashboard {
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+    .dashboard h2 {
+        color: #004AAD; /* Primary Dark Blue */
+        margin-bottom: 5px;
+    }
+
+    .dashboard p {
+        color: #666;
+        margin-bottom: 25px;
+    }
+
+.dashboard-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+    .dashboard-section h3 {
+        color: #1abc9c; /* Accent Green */
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+        margin-bottom: 15px;
+    }
+
+/* Table Styling */
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+    .dashboard-table thead tr {
+        background-color: #f1f1f1;
+        border-bottom: 2px solid #ddd;
+    }
+
+    .dashboard-table th,
+    .dashboard-table td {
+        padding: 12px 15px;
+        text-align: left;
+        border: 1px solid #eee;
+        vertical-align: middle;
+    }
+
+    .dashboard-table tbody tr:hover {
+        background-color: #f8fcfb; /* Light hover effect */
+    }
+
+/* Status Badges for Visual Cues */
+.status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.85em;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: white;
+}
+
+.status-pending {
+    background-color: #f39c12; /* Orange */
+}
+
+.status-confirmed {
+    background-color: #2ecc71; /* Green */
+}
+
+.status-cancelled {
+    background-color: #e74c3c; /* Red */
+}
+
+.status-completed {
+    background-color: #34495e; /* Dark Gray */
+}
+
+/* Action Area (Select and Button) */
+.dashboard-table td:last-child {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.status-select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+.update-btn {
+    /* Ensures the update button is small and distinct */
+    padding: 8px 15px;
+    margin: 0;
+}
+
+.no-appointments {
+    padding: 30px;
+    text-align: center;
+    background-color: #e8f8f5;
+    color: #1abc9c;
+    border: 1px dashed #1abc9c;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+
+.notes-cell {
+    font-size: 0.9em;
+    color: #777;
+    max-width: 180px; /* Limits width to keep table compact */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Style the form wrapper to prevent full-width stretching */
+.appointment-manager {
+    overflow-x: auto; /* Allows horizontal scrolling on small screens */
+}
+
+/* --- APPOINTMENT PAGE STYLES (appointment.php) --- */
+
+/* 1. Banner Section */
+.appointment-banner-section {
+    position: relative;
+    height: 250px; /* Adjust height as needed */
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-banner {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%); /* Darkens image for better text readability */
+}
+
+.appointment-banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 10;
+}
+
+    .appointment-banner-text h2 {
+        font-size: 2.5em;
+        margin: 0;
+        color: white;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    .appointment-banner-text p {
+        font-size: 1.2em;
+        margin-top: 10px;
+    }
+
+/* 2. Form Section */
+#booking-form {
+    max-width: 800px;
+    margin: 0 auto 50px; /* Center the form */
+    padding: 0 15px;
+}
+
+.form-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #004AAD; /* Accent line */
+}
+
+    .form-card h2 {
+        text-align: center;
+        color: #004AAD;
+        margin-bottom: 25px;
+    }
+
+/* Form Row Layout (Crucial for two-column design) */
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+    .form-row .col {
+        flex: 1; /* Makes each column take equal space */
+    }
+
+.form-card label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.95em;
+}
+
+.form-card input[type="text"],
+.form-card input[type="date"],
+.form-card input[type="time"],
+.form-card select,
+.form-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1em;
+    margin-bottom: 15px; /* Spacing below the input */
+}
+
+.form-card textarea {
+    resize: vertical;
+}
+
+.form-card .small {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+}
+
+/* Styling the submit button */
+.form-card .btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 650px) {
+    .form-row {
+        flex-direction: column; /* Stacks columns on smaller screens */
+        gap: 0;
+    }
+
+    .appointment-banner-text h2 {
+        font-size: 1.8em;
+    }
+}
+/* ---------------------------------
+   GLOBAL STYLING 
+--------------------------------- */
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* --- Header Layout (Desktop Default) --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    /* 1. HEADER BACKGROUND: Navy Blue */
+    background-color: #1338be;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Site Title Styling */
+.site-title-link {
+    text-decoration: none;
+    /* Title text color against navy background */
+    color: white;
+}
+
+header h1 {
+    font-size: 1.5em;
+    margin: 0;
+    padding: 0;
+}
+
+/* Desktop Navigation Links */
+.main-nav a {
+    text-decoration: none;
+    padding: 8px 15px;
+    margin-left: 5px;
+    /* Link text color against navy background */
+    color: white;
+    transition: background-color 0.3s;
+}
+
+    /* --- Desktop Teal Color for Links --- */
+    .main-nav a:hover, .main-nav a.active {
+        /* 2. BUTTON/LINK HIGHLIGHT: Teal */
+        background-color: #1abc9c;
+        color: white;
+        border-radius: 4px;
+    }
+
+/* Hide the hamburger components on desktop */
+.menu-icon,
+.menu-toggle {
+    display: none;
+}
+
+/* ---------------------------------
+   MOBILE STYLING (MEDIA QUERY)
+--------------------------------- */
+@media (max-width: 768px) {
+
+    /* Show the hamburger icon */
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        z-index: 20;
+        padding: 5px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    /* Styling for the three bars */
+    .menu-icon .bar {
+        width: 25px;
+        height: 3px;
+        /* Hamburger bars are white so they show up on the Navy Header */
+        background-color: white;
+        margin: 4px 0;
+        transition: 0.4s;
+    }
+
+    /* Mobile Navigation (Hidden by default) */
+    .main-nav {
+        position: absolute;
+        top: 50px;
+        left: 0;
+        width: 100%;
+        background-color: #333; /* Dark grey mobile menu background for contrast */
+        flex-direction: column;
+        display: none;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        z-index: 10;
+    }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            text-align: left;
+            color: white;
+            width: 100%;
+            margin: 0;
+        }
+
+            /* --- Mobile Teal Color for Links --- */
+            .main-nav a:hover, .main-nav a.active {
+                /* 3. MOBILE BUTTON/LINK HIGHLIGHT: Teal */
+                background-color: #1abc9c;
+                color: white;
+            }
+
+    /* Toggle visibility when the checkbox is checked */
+    #menu-toggle:checked ~ .main-nav {
+        display: flex;
+    }
+
+    /* Hamburger icon animation (X shape) */
+    #menu-toggle:checked + .menu-icon .bar:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    #menu-toggle:checked + .menu-icon .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle:checked + .menu-icon .bar:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+}
+/* ---------------------------------
+   FOOTER STYLING 
+--------------------------------- */
+footer {
+    /* Footer background matches the Blue header */
+    background-color: #1338be;
+    color: white;
+    padding: 30px 20px 0;
+    border-top: 5px solid #1abc9c; /* Teal separator line */
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 20px;
+}
+
+    .footer-column h3 {
+        border-bottom: 2px solid #1abc9c; /* Teal line under section titles */
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+        font-size: 1.2em;
+    }
+
+    /* Footer Links and Text */
+    .footer-column p, .footer-column li {
+        margin: 5px 0;
+        list-style: none;
+    }
+
+    .footer-column ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-column a {
+        color: white;
+        text-decoration: none;
+        transition: color 0.3s;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+        /* --- Footer Teal Link Color --- */
+        .footer-column a:hover {
+            color: #1abc9c; /* Teal hover color */
+        }
+
+/* Social Icon Styling */
+.social-icons a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.social-icons .icon {
+    font-size: 1.5em;
+    margin-right: 10px;
+}
+
+/* Copyright Bar */
+.footer-bottom {
+    background-color: rgba(0, 0, 0, 0.2); /* Slightly darker bar */
+    text-align: center;
+    padding: 10px 20px;
+    margin-top: 20px;
+}
+
+
+/* ---------------------------------
+   MOBILE STYLING (MEDIA QUERY)
+--------------------------------- */
+@media (max-width: 768px) {
+
+    /* Show the hamburger icon */
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        z-index: 20;
+        padding: 5px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    /* Styling for the three bars */
+    .menu-icon .bar {
+        width: 25px;
+        height: 3px;
+        background-color: white; /* White bars on blue header */
+        margin: 4px 0;
+        transition: 0.4s;
+    }
+
+    /* Mobile Navigation (Menu on dark background) */
+    .main-nav {
+        position: absolute;
+        top: 50px;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        flex-direction: column;
+        display: none;
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        z-index: 10;
+    }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            text-align: left;
+            color: white;
+            width: 100%;
+            margin: 0;
+        }
+
+            /* Mobile Teal Link Color */
+            .main-nav a:hover, .main-nav a.active {
+                background-color: #1abc9c;
+            }
+
+    /* Toggle visibility when the checkbox is checked */
+    #menu-toggle:checked ~ .main-nav {
+        display: flex;
+    }
+
+    /* Hamburger icon animation (X shape) */
+    #menu-toggle:checked + .menu-icon .bar:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    #menu-toggle:checked + .menu-icon .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    #menu-toggle:checked + .menu-icon .bar:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+
+    /* Footer Mobile Responsiveness */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-column {
+        min-width: 90%;                        
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .social-icons a {
+        justify-content: center; /* Center social links on mobile */
+    }
+}

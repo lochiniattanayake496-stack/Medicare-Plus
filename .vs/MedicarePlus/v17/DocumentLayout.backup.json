@@ -1,0 +1,516 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\MedicarePlus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\header.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:header.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\upload_report_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:upload_report_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\update_appointment_status.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:update_appointment_status.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\services.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:services.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\register_user.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:register_user.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\register_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:register_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\register.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:register.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\patient-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:patient-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\logout.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:logout.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\login_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:login_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\doctor-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:doctor-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\login_password.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:login_password.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\login.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:login.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\index.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:index.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\generate_hash_new.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:generate_hash_new.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\footer.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:footer.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\doctors.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:doctors.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\db_connect.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:db_connect.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\contact_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:contact_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\contact.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:contact.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\book_appointment_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:book_appointment_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\appointment.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appointment.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\admin_add_doctor.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin_add_doctor.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\admin-view-users.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin-view-users.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\admin-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin-dashboard.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\add_service_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:add_service_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\add_report_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:add_report_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\add_rating_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:add_rating_process.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\xampp\\htdocs\\MedicarePlus\\about.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:about.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "register_user.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\register_user.php",
+              "RelativeDocumentMoniker": "register_user.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\register_user.php",
+              "RelativeToolTip": "register_user.php",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwDkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:03:07.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\style.css",
+              "RelativeDocumentMoniker": "style.css",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\style.css",
+              "RelativeToolTip": "style.css",
+              "ViewState": "AgIAAGwFAAAAAAAAAAAcwL4FAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-09T07:04:35.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "services.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\services.php",
+              "RelativeDocumentMoniker": "services.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\services.php",
+              "RelativeToolTip": "services.php",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAYwIYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:03:22.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "update_appointment_status.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\update_appointment_status.php",
+              "RelativeDocumentMoniker": "update_appointment_status.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\update_appointment_status.php",
+              "RelativeToolTip": "update_appointment_status.php",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:03:42.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "upload_report_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\upload_report_process.php",
+              "RelativeDocumentMoniker": "upload_report_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\upload_report_process.php",
+              "RelativeToolTip": "upload_report_process.php",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwFAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:03:52.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "header.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\header.php",
+              "RelativeDocumentMoniker": "header.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\header.php",
+              "RelativeToolTip": "header.php",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:40:59.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "register_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\register_process.php",
+              "RelativeDocumentMoniker": "register_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\register_process.php",
+              "RelativeToolTip": "register_process.php",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:02:16.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "register.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\register.php",
+              "RelativeDocumentMoniker": "register.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\register.php",
+              "RelativeToolTip": "register.php",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwD0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:02:06.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "patient-dashboard.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\patient-dashboard.php",
+              "RelativeDocumentMoniker": "patient-dashboard.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\patient-dashboard.php",
+              "RelativeToolTip": "patient-dashboard.php",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAYwJoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T07:01:56.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "logout.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\logout.php",
+              "RelativeDocumentMoniker": "logout.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\logout.php",
+              "RelativeToolTip": "logout.php",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwBYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:58:40.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "login_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\login_process.php",
+              "RelativeDocumentMoniker": "login_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\login_process.php",
+              "RelativeToolTip": "login_process.php",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwEQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:58:17.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "doctor-dashboard.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\doctor-dashboard.php",
+              "RelativeDocumentMoniker": "doctor-dashboard.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\doctor-dashboard.php",
+              "RelativeToolTip": "doctor-dashboard.php",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAM8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:39:08.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\index.php",
+              "RelativeDocumentMoniker": "index.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\index.php",
+              "RelativeToolTip": "index.php",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAwKkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:56:23.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "generate_hash_new.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\generate_hash_new.php",
+              "RelativeDocumentMoniker": "generate_hash_new.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\generate_hash_new.php",
+              "RelativeToolTip": "generate_hash_new.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:40:45.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "footer.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\footer.php",
+              "RelativeDocumentMoniker": "footer.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\footer.php",
+              "RelativeToolTip": "footer.php",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:40:24.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "doctors.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\doctors.php",
+              "RelativeDocumentMoniker": "doctors.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\doctors.php",
+              "RelativeToolTip": "doctors.php",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAAwH8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:39:31.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "db_connect.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\db_connect.php",
+              "RelativeDocumentMoniker": "db_connect.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\db_connect.php",
+              "RelativeToolTip": "db_connect.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:38:55.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "login_password.txt",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\login_password.txt",
+              "RelativeDocumentMoniker": "login_password.txt",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\login_password.txt",
+              "RelativeToolTip": "login_password.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-09T07:26:49.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "login.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\login.php",
+              "RelativeDocumentMoniker": "login.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\login.php",
+              "RelativeToolTip": "login.php",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwD4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:57:33.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "contact_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\contact_process.php",
+              "RelativeDocumentMoniker": "contact_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\contact_process.php",
+              "RelativeToolTip": "contact_process.php",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwD4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:38:23.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "contact.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\contact.php",
+              "RelativeDocumentMoniker": "contact.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\contact.php",
+              "RelativeToolTip": "contact.php",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwDoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:37:47.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "book_appointment_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\book_appointment_process.php",
+              "RelativeDocumentMoniker": "book_appointment_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\book_appointment_process.php",
+              "RelativeToolTip": "book_appointment_process.php",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwEQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:37:27.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appointment.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\appointment.php",
+              "RelativeDocumentMoniker": "appointment.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\appointment.php",
+              "RelativeToolTip": "appointment.php",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwG0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:36:39.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "admin_add_doctor.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\admin_add_doctor.php",
+              "RelativeDocumentMoniker": "admin_add_doctor.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\admin_add_doctor.php",
+              "RelativeToolTip": "admin_add_doctor.php",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAwGsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:36:02.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "admin-view-users.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\admin-view-users.php",
+              "RelativeDocumentMoniker": "admin-view-users.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\admin-view-users.php",
+              "RelativeToolTip": "admin-view-users.php",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAwFkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:35:36.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "admin-dashboard.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\admin-dashboard.php",
+              "RelativeDocumentMoniker": "admin-dashboard.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\admin-dashboard.php",
+              "RelativeToolTip": "admin-dashboard.php",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAwK0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:35:02.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "add_service_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\add_service_process.php",
+              "RelativeDocumentMoniker": "add_service_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\add_service_process.php",
+              "RelativeToolTip": "add_service_process.php",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwB0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:34:41.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "add_report_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\add_report_process.php",
+              "RelativeDocumentMoniker": "add_report_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\add_report_process.php",
+              "RelativeToolTip": "add_report_process.php",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwEAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:34:05.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "add_rating_process.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\add_rating_process.php",
+              "RelativeDocumentMoniker": "add_rating_process.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\add_rating_process.php",
+              "RelativeToolTip": "add_rating_process.php",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwC0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:33:19.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "about.php",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\MedicarePlus\\about.php",
+              "RelativeDocumentMoniker": "about.php",
+              "ToolTip": "C:\\xampp\\htdocs\\MedicarePlus\\about.php",
+              "RelativeToolTip": "about.php",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAwE4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-09T06:00:44.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
